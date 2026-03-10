@@ -1,0 +1,100 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+ <modelVersion>4.0.0</modelVersion>
+
+ <groupId>com.enterprise</groupId>
+ <artifactId>employee-management</artifactId>
+ <version>1.0-SNAPSHOT</version>
+ <packaging>war</packaging>
+
+ <dependencies>
+
+  <dependency>
+   <groupId>org.apache.struts</groupId>
+   <artifactId>struts2-core</artifactId>
+   <version>2.5.33</version>
+  </dependency>
+
+  <!-- Struts2 Spring plugin to let Struts obtain actions from Spring -->
+  <dependency>
+    <groupId>org.apache.struts</groupId>
+    <artifactId>struts2-spring-plugin</artifactId>
+    <version>2.5.33</version>
+  </dependency>
+
+  <!-- Explicit Spring Core and Beans to ensure ApplicationStartup class is packaged -->
+  <dependency>
+    <groupId>org.springframework</groupId>
+    <artifactId>spring-core</artifactId>
+    <version>5.3.30</version>
+  </dependency>
+
+  <dependency>
+    <groupId>org.springframework</groupId>
+    <artifactId>spring-beans</artifactId>
+    <version>5.3.30</version>
+  </dependency>
+
+  <dependency>
+   <groupId>org.springframework</groupId>
+   <artifactId>spring-context</artifactId>
+   <version>5.3.30</version>
+  </dependency>
+
+  <!-- Spring Web for ContextLoaderListener -->
+  <dependency>
+    <groupId>org.springframework</groupId>
+    <artifactId>spring-web</artifactId>
+    <version>5.3.30</version>
+  </dependency>
+
+  <!-- Spring JDBC for DriverManagerDataSource -->
+  <dependency>
+    <groupId>org.springframework</groupId>
+    <artifactId>spring-jdbc</artifactId>
+    <version>5.3.30</version>
+  </dependency>
+
+  <!-- Spring TX for @Transactional support -->
+  <dependency>
+    <groupId>org.springframework</groupId>
+    <artifactId>spring-tx</artifactId>
+    <version>5.3.30</version>
+  </dependency>
+
+  <dependency>
+   <groupId>org.springframework</groupId>
+   <artifactId>spring-orm</artifactId>
+   <version>5.3.30</version>
+  </dependency>
+
+  <dependency>
+   <groupId>org.hibernate</groupId>
+   <artifactId>hibernate-core</artifactId>
+   <version>5.6.15.Final</version>
+  </dependency>
+
+  <!-- JPA API (javax.persistence) required by your entity imports -->
+  <dependency>
+    <groupId>javax.persistence</groupId>
+    <artifactId>javax.persistence-api</artifactId>
+    <version>2.2</version>
+  </dependency>
+
+  <!-- PostgreSQL JDBC driver -->
+  <dependency>
+    <groupId>org.postgresql</groupId>
+    <artifactId>postgresql</artifactId>
+    <version>42.6.0</version>
+  </dependency>
+
+  <dependency>
+   <groupId>junit</groupId>
+   <artifactId>junit</artifactId>
+   <version>4.13.2</version>
+   <scope>test</scope>
+  </dependency>
+
+ </dependencies>
+</project>
